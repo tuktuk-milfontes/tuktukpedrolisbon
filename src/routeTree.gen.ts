@@ -10,33 +10,760 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AvaliacoesRouteImport } from './routes/avaliacoes'
+import { Route as ContactosRouteImport } from './routes/contactos'
+import { Route as CookiesRouteImport } from './routes/cookies'
+import { Route as FrotaRouteImport } from './routes/frota'
+import { Route as GaleriaRouteImport } from './routes/galeria'
+import { Route as PrivacidadeRouteImport } from './routes/privacidade'
+import { Route as ReservasRouteImport } from './routes/reservas'
+import { Route as SobreNosRouteImport } from './routes/sobre-nos'
+import { Route as TermosRouteImport } from './routes/termos'
+import { Route as EnIndexRouteImport } from './routes/en/index'
+import { Route as EnAboutUsRouteImport } from './routes/en/about-us'
+import { Route as EnBookingRouteImport } from './routes/en/booking'
+import { Route as EnContactRouteImport } from './routes/en/contact'
+import { Route as EnCookiesRouteImport } from './routes/en/cookies'
+import { Route as EnFleetRouteImport } from './routes/en/fleet'
+import { Route as EnGalleryRouteImport } from './routes/en/gallery'
+import { Route as EnPrivacyRouteImport } from './routes/en/privacy'
+import { Route as EnReviewsRouteImport } from './routes/en/reviews'
+import { Route as EnTermsRouteImport } from './routes/en/terms'
+import { Route as EsIndexRouteImport } from './routes/es/index'
+import { Route as EsContactoRouteImport } from './routes/es/contacto'
+import { Route as EsCookiesRouteImport } from './routes/es/cookies'
+import { Route as EsFlotaRouteImport } from './routes/es/flota'
+import { Route as EsGaleriaRouteImport } from './routes/es/galeria'
+import { Route as EsPrivacidadRouteImport } from './routes/es/privacidad'
+import { Route as EsResenasRouteImport } from './routes/es/resenas'
+import { Route as EsReservasRouteImport } from './routes/es/reservas'
+import { Route as EsSobreNosotrosRouteImport } from './routes/es/sobre-nosotros'
+import { Route as EsTerminosRouteImport } from './routes/es/terminos'
+import { Route as FrIndexRouteImport } from './routes/fr/index'
+import { Route as FrAProposRouteImport } from './routes/fr/a-propos'
+import { Route as FrAvisRouteImport } from './routes/fr/avis'
+import { Route as FrConditionsRouteImport } from './routes/fr/conditions'
+import { Route as FrConfidentialiteRouteImport } from './routes/fr/confidentialite'
+import { Route as FrContactRouteImport } from './routes/fr/contact'
+import { Route as FrCookiesRouteImport } from './routes/fr/cookies'
+import { Route as FrFlotteRouteImport } from './routes/fr/flotte'
+import { Route as FrGalerieRouteImport } from './routes/fr/galerie'
+import { Route as FrReservationRouteImport } from './routes/fr/reservation'
+import { Route as PasseiosIndexRouteImport } from './routes/passeios/index'
+import { Route as PasseiosAlfamaMourariaGracaRouteImport } from './routes/passeios/alfama-mouraria-graca'
+import { Route as PasseiosExperienciasEspeciaisRouteImport } from './routes/passeios/experiencias-especiais'
+import { Route as PasseiosPersonalizadosRouteImport } from './routes/passeios/personalizados'
+import { Route as EnToursIndexRouteImport } from './routes/en/tours/index'
+import { Route as EnToursAlfamaMourariaGracaRouteImport } from './routes/en/tours/alfama-mouraria-graca'
+import { Route as EnToursCustomToursRouteImport } from './routes/en/tours/custom-tours'
+import { Route as EnToursSpecialExperiencesRouteImport } from './routes/en/tours/special-experiences'
+import { Route as EsPaseosIndexRouteImport } from './routes/es/paseos/index'
+import { Route as EsPaseosAlfamaMourariaGracaRouteImport } from './routes/es/paseos/alfama-mouraria-graca'
+import { Route as EsPaseosExperienciasEspecialesRouteImport } from './routes/es/paseos/experiencias-especiales'
+import { Route as EsPaseosPersonalizadosRouteImport } from './routes/es/paseos/personalizados'
+import { Route as FrExcursionsIndexRouteImport } from './routes/fr/excursions/index'
+import { Route as FrExcursionsAlfamaMourariaGracaRouteImport } from './routes/fr/excursions/alfama-mouraria-graca'
+import { Route as FrExcursionsExperiencesSpecialesRouteImport } from './routes/fr/excursions/experiences-speciales'
+import { Route as FrExcursionsSurMesureRouteImport } from './routes/fr/excursions/sur-mesure'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AvaliacoesRoute = AvaliacoesRouteImport.update({
+  id: '/avaliacoes',
+  path: '/avaliacoes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactosRoute = ContactosRouteImport.update({
+  id: '/contactos',
+  path: '/contactos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CookiesRoute = CookiesRouteImport.update({
+  id: '/cookies',
+  path: '/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrotaRoute = FrotaRouteImport.update({
+  id: '/frota',
+  path: '/frota',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GaleriaRoute = GaleriaRouteImport.update({
+  id: '/galeria',
+  path: '/galeria',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacidadeRoute = PrivacidadeRouteImport.update({
+  id: '/privacidade',
+  path: '/privacidade',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReservasRoute = ReservasRouteImport.update({
+  id: '/reservas',
+  path: '/reservas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SobreNosRoute = SobreNosRouteImport.update({
+  id: '/sobre-nos',
+  path: '/sobre-nos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermosRoute = TermosRouteImport.update({
+  id: '/termos',
+  path: '/termos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnIndexRoute = EnIndexRouteImport.update({
+  id: '/en/',
+  path: '/en/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnAboutUsRoute = EnAboutUsRouteImport.update({
+  id: '/en/about-us',
+  path: '/en/about-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnBookingRoute = EnBookingRouteImport.update({
+  id: '/en/booking',
+  path: '/en/booking',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnContactRoute = EnContactRouteImport.update({
+  id: '/en/contact',
+  path: '/en/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnCookiesRoute = EnCookiesRouteImport.update({
+  id: '/en/cookies',
+  path: '/en/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnFleetRoute = EnFleetRouteImport.update({
+  id: '/en/fleet',
+  path: '/en/fleet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnGalleryRoute = EnGalleryRouteImport.update({
+  id: '/en/gallery',
+  path: '/en/gallery',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnPrivacyRoute = EnPrivacyRouteImport.update({
+  id: '/en/privacy',
+  path: '/en/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnReviewsRoute = EnReviewsRouteImport.update({
+  id: '/en/reviews',
+  path: '/en/reviews',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnTermsRoute = EnTermsRouteImport.update({
+  id: '/en/terms',
+  path: '/en/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsIndexRoute = EsIndexRouteImport.update({
+  id: '/es/',
+  path: '/es/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsContactoRoute = EsContactoRouteImport.update({
+  id: '/es/contacto',
+  path: '/es/contacto',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsCookiesRoute = EsCookiesRouteImport.update({
+  id: '/es/cookies',
+  path: '/es/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsFlotaRoute = EsFlotaRouteImport.update({
+  id: '/es/flota',
+  path: '/es/flota',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsGaleriaRoute = EsGaleriaRouteImport.update({
+  id: '/es/galeria',
+  path: '/es/galeria',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsPrivacidadRoute = EsPrivacidadRouteImport.update({
+  id: '/es/privacidad',
+  path: '/es/privacidad',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsResenasRoute = EsResenasRouteImport.update({
+  id: '/es/resenas',
+  path: '/es/resenas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsReservasRoute = EsReservasRouteImport.update({
+  id: '/es/reservas',
+  path: '/es/reservas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsSobreNosotrosRoute = EsSobreNosotrosRouteImport.update({
+  id: '/es/sobre-nosotros',
+  path: '/es/sobre-nosotros',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsTerminosRoute = EsTerminosRouteImport.update({
+  id: '/es/terminos',
+  path: '/es/terminos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrIndexRoute = FrIndexRouteImport.update({
+  id: '/fr/',
+  path: '/fr/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrAProposRoute = FrAProposRouteImport.update({
+  id: '/fr/a-propos',
+  path: '/fr/a-propos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrAvisRoute = FrAvisRouteImport.update({
+  id: '/fr/avis',
+  path: '/fr/avis',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrConditionsRoute = FrConditionsRouteImport.update({
+  id: '/fr/conditions',
+  path: '/fr/conditions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrConfidentialiteRoute = FrConfidentialiteRouteImport.update({
+  id: '/fr/confidentialite',
+  path: '/fr/confidentialite',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrContactRoute = FrContactRouteImport.update({
+  id: '/fr/contact',
+  path: '/fr/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrCookiesRoute = FrCookiesRouteImport.update({
+  id: '/fr/cookies',
+  path: '/fr/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrFlotteRoute = FrFlotteRouteImport.update({
+  id: '/fr/flotte',
+  path: '/fr/flotte',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrGalerieRoute = FrGalerieRouteImport.update({
+  id: '/fr/galerie',
+  path: '/fr/galerie',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrReservationRoute = FrReservationRouteImport.update({
+  id: '/fr/reservation',
+  path: '/fr/reservation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PasseiosIndexRoute = PasseiosIndexRouteImport.update({
+  id: '/passeios/',
+  path: '/passeios/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PasseiosAlfamaMourariaGracaRoute =
+  PasseiosAlfamaMourariaGracaRouteImport.update({
+    id: '/passeios/alfama-mouraria-graca',
+    path: '/passeios/alfama-mouraria-graca',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PasseiosExperienciasEspeciaisRoute =
+  PasseiosExperienciasEspeciaisRouteImport.update({
+    id: '/passeios/experiencias-especiais',
+    path: '/passeios/experiencias-especiais',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PasseiosPersonalizadosRoute = PasseiosPersonalizadosRouteImport.update({
+  id: '/passeios/personalizados',
+  path: '/passeios/personalizados',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnToursIndexRoute = EnToursIndexRouteImport.update({
+  id: '/en/tours/',
+  path: '/en/tours/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnToursAlfamaMourariaGracaRoute =
+  EnToursAlfamaMourariaGracaRouteImport.update({
+    id: '/en/tours/alfama-mouraria-graca',
+    path: '/en/tours/alfama-mouraria-graca',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnToursCustomToursRoute = EnToursCustomToursRouteImport.update({
+  id: '/en/tours/custom-tours',
+  path: '/en/tours/custom-tours',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnToursSpecialExperiencesRoute =
+  EnToursSpecialExperiencesRouteImport.update({
+    id: '/en/tours/special-experiences',
+    path: '/en/tours/special-experiences',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsPaseosIndexRoute = EsPaseosIndexRouteImport.update({
+  id: '/es/paseos/',
+  path: '/es/paseos/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsPaseosAlfamaMourariaGracaRoute =
+  EsPaseosAlfamaMourariaGracaRouteImport.update({
+    id: '/es/paseos/alfama-mouraria-graca',
+    path: '/es/paseos/alfama-mouraria-graca',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsPaseosExperienciasEspecialesRoute =
+  EsPaseosExperienciasEspecialesRouteImport.update({
+    id: '/es/paseos/experiencias-especiales',
+    path: '/es/paseos/experiencias-especiales',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsPaseosPersonalizadosRoute = EsPaseosPersonalizadosRouteImport.update({
+  id: '/es/paseos/personalizados',
+  path: '/es/paseos/personalizados',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrExcursionsIndexRoute = FrExcursionsIndexRouteImport.update({
+  id: '/fr/excursions/',
+  path: '/fr/excursions/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FrExcursionsAlfamaMourariaGracaRoute =
+  FrExcursionsAlfamaMourariaGracaRouteImport.update({
+    id: '/fr/excursions/alfama-mouraria-graca',
+    path: '/fr/excursions/alfama-mouraria-graca',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FrExcursionsExperiencesSpecialesRoute =
+  FrExcursionsExperiencesSpecialesRouteImport.update({
+    id: '/fr/excursions/experiences-speciales',
+    path: '/fr/excursions/experiences-speciales',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FrExcursionsSurMesureRoute = FrExcursionsSurMesureRouteImport.update({
+  id: '/fr/excursions/sur-mesure',
+  path: '/fr/excursions/sur-mesure',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/avaliacoes': typeof AvaliacoesRoute
+  '/contactos': typeof ContactosRoute
+  '/cookies': typeof CookiesRoute
+  '/frota': typeof FrotaRoute
+  '/galeria': typeof GaleriaRoute
+  '/privacidade': typeof PrivacidadeRoute
+  '/reservas': typeof ReservasRoute
+  '/sobre-nos': typeof SobreNosRoute
+  '/termos': typeof TermosRoute
+  '/en/about-us': typeof EnAboutUsRoute
+  '/en/booking': typeof EnBookingRoute
+  '/en/contact': typeof EnContactRoute
+  '/en/cookies': typeof EnCookiesRoute
+  '/en/fleet': typeof EnFleetRoute
+  '/en/gallery': typeof EnGalleryRoute
+  '/en/privacy': typeof EnPrivacyRoute
+  '/en/reviews': typeof EnReviewsRoute
+  '/en/terms': typeof EnTermsRoute
+  '/es/contacto': typeof EsContactoRoute
+  '/es/cookies': typeof EsCookiesRoute
+  '/es/flota': typeof EsFlotaRoute
+  '/es/galeria': typeof EsGaleriaRoute
+  '/es/privacidad': typeof EsPrivacidadRoute
+  '/es/resenas': typeof EsResenasRoute
+  '/es/reservas': typeof EsReservasRoute
+  '/es/sobre-nosotros': typeof EsSobreNosotrosRoute
+  '/es/terminos': typeof EsTerminosRoute
+  '/fr/a-propos': typeof FrAProposRoute
+  '/fr/avis': typeof FrAvisRoute
+  '/fr/conditions': typeof FrConditionsRoute
+  '/fr/confidentialite': typeof FrConfidentialiteRoute
+  '/fr/contact': typeof FrContactRoute
+  '/fr/cookies': typeof FrCookiesRoute
+  '/fr/flotte': typeof FrFlotteRoute
+  '/fr/galerie': typeof FrGalerieRoute
+  '/fr/reservation': typeof FrReservationRoute
+  '/passeios/alfama-mouraria-graca': typeof PasseiosAlfamaMourariaGracaRoute
+  '/passeios/experiencias-especiais': typeof PasseiosExperienciasEspeciaisRoute
+  '/passeios/personalizados': typeof PasseiosPersonalizadosRoute
+  '/en/': typeof EnIndexRoute
+  '/es/': typeof EsIndexRoute
+  '/fr/': typeof FrIndexRoute
+  '/passeios/': typeof PasseiosIndexRoute
+  '/en/tours/alfama-mouraria-graca': typeof EnToursAlfamaMourariaGracaRoute
+  '/en/tours/custom-tours': typeof EnToursCustomToursRoute
+  '/en/tours/special-experiences': typeof EnToursSpecialExperiencesRoute
+  '/es/paseos/alfama-mouraria-graca': typeof EsPaseosAlfamaMourariaGracaRoute
+  '/es/paseos/experiencias-especiales': typeof EsPaseosExperienciasEspecialesRoute
+  '/es/paseos/personalizados': typeof EsPaseosPersonalizadosRoute
+  '/fr/excursions/alfama-mouraria-graca': typeof FrExcursionsAlfamaMourariaGracaRoute
+  '/fr/excursions/experiences-speciales': typeof FrExcursionsExperiencesSpecialesRoute
+  '/fr/excursions/sur-mesure': typeof FrExcursionsSurMesureRoute
+  '/en/tours/': typeof EnToursIndexRoute
+  '/es/paseos/': typeof EsPaseosIndexRoute
+  '/fr/excursions/': typeof FrExcursionsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/avaliacoes': typeof AvaliacoesRoute
+  '/contactos': typeof ContactosRoute
+  '/cookies': typeof CookiesRoute
+  '/frota': typeof FrotaRoute
+  '/galeria': typeof GaleriaRoute
+  '/privacidade': typeof PrivacidadeRoute
+  '/reservas': typeof ReservasRoute
+  '/sobre-nos': typeof SobreNosRoute
+  '/termos': typeof TermosRoute
+  '/en/about-us': typeof EnAboutUsRoute
+  '/en/booking': typeof EnBookingRoute
+  '/en/contact': typeof EnContactRoute
+  '/en/cookies': typeof EnCookiesRoute
+  '/en/fleet': typeof EnFleetRoute
+  '/en/gallery': typeof EnGalleryRoute
+  '/en/privacy': typeof EnPrivacyRoute
+  '/en/reviews': typeof EnReviewsRoute
+  '/en/terms': typeof EnTermsRoute
+  '/es/contacto': typeof EsContactoRoute
+  '/es/cookies': typeof EsCookiesRoute
+  '/es/flota': typeof EsFlotaRoute
+  '/es/galeria': typeof EsGaleriaRoute
+  '/es/privacidad': typeof EsPrivacidadRoute
+  '/es/resenas': typeof EsResenasRoute
+  '/es/reservas': typeof EsReservasRoute
+  '/es/sobre-nosotros': typeof EsSobreNosotrosRoute
+  '/es/terminos': typeof EsTerminosRoute
+  '/fr/a-propos': typeof FrAProposRoute
+  '/fr/avis': typeof FrAvisRoute
+  '/fr/conditions': typeof FrConditionsRoute
+  '/fr/confidentialite': typeof FrConfidentialiteRoute
+  '/fr/contact': typeof FrContactRoute
+  '/fr/cookies': typeof FrCookiesRoute
+  '/fr/flotte': typeof FrFlotteRoute
+  '/fr/galerie': typeof FrGalerieRoute
+  '/fr/reservation': typeof FrReservationRoute
+  '/passeios/alfama-mouraria-graca': typeof PasseiosAlfamaMourariaGracaRoute
+  '/passeios/experiencias-especiais': typeof PasseiosExperienciasEspeciaisRoute
+  '/passeios/personalizados': typeof PasseiosPersonalizadosRoute
+  '/en': typeof EnIndexRoute
+  '/es': typeof EsIndexRoute
+  '/fr': typeof FrIndexRoute
+  '/passeios': typeof PasseiosIndexRoute
+  '/en/tours/alfama-mouraria-graca': typeof EnToursAlfamaMourariaGracaRoute
+  '/en/tours/custom-tours': typeof EnToursCustomToursRoute
+  '/en/tours/special-experiences': typeof EnToursSpecialExperiencesRoute
+  '/es/paseos/alfama-mouraria-graca': typeof EsPaseosAlfamaMourariaGracaRoute
+  '/es/paseos/experiencias-especiales': typeof EsPaseosExperienciasEspecialesRoute
+  '/es/paseos/personalizados': typeof EsPaseosPersonalizadosRoute
+  '/fr/excursions/alfama-mouraria-graca': typeof FrExcursionsAlfamaMourariaGracaRoute
+  '/fr/excursions/experiences-speciales': typeof FrExcursionsExperiencesSpecialesRoute
+  '/fr/excursions/sur-mesure': typeof FrExcursionsSurMesureRoute
+  '/en/tours': typeof EnToursIndexRoute
+  '/es/paseos': typeof EsPaseosIndexRoute
+  '/fr/excursions': typeof FrExcursionsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/avaliacoes': typeof AvaliacoesRoute
+  '/contactos': typeof ContactosRoute
+  '/cookies': typeof CookiesRoute
+  '/frota': typeof FrotaRoute
+  '/galeria': typeof GaleriaRoute
+  '/privacidade': typeof PrivacidadeRoute
+  '/reservas': typeof ReservasRoute
+  '/sobre-nos': typeof SobreNosRoute
+  '/termos': typeof TermosRoute
+  '/en/about-us': typeof EnAboutUsRoute
+  '/en/booking': typeof EnBookingRoute
+  '/en/contact': typeof EnContactRoute
+  '/en/cookies': typeof EnCookiesRoute
+  '/en/fleet': typeof EnFleetRoute
+  '/en/gallery': typeof EnGalleryRoute
+  '/en/privacy': typeof EnPrivacyRoute
+  '/en/reviews': typeof EnReviewsRoute
+  '/en/terms': typeof EnTermsRoute
+  '/es/contacto': typeof EsContactoRoute
+  '/es/cookies': typeof EsCookiesRoute
+  '/es/flota': typeof EsFlotaRoute
+  '/es/galeria': typeof EsGaleriaRoute
+  '/es/privacidad': typeof EsPrivacidadRoute
+  '/es/resenas': typeof EsResenasRoute
+  '/es/reservas': typeof EsReservasRoute
+  '/es/sobre-nosotros': typeof EsSobreNosotrosRoute
+  '/es/terminos': typeof EsTerminosRoute
+  '/fr/a-propos': typeof FrAProposRoute
+  '/fr/avis': typeof FrAvisRoute
+  '/fr/conditions': typeof FrConditionsRoute
+  '/fr/confidentialite': typeof FrConfidentialiteRoute
+  '/fr/contact': typeof FrContactRoute
+  '/fr/cookies': typeof FrCookiesRoute
+  '/fr/flotte': typeof FrFlotteRoute
+  '/fr/galerie': typeof FrGalerieRoute
+  '/fr/reservation': typeof FrReservationRoute
+  '/passeios/alfama-mouraria-graca': typeof PasseiosAlfamaMourariaGracaRoute
+  '/passeios/experiencias-especiais': typeof PasseiosExperienciasEspeciaisRoute
+  '/passeios/personalizados': typeof PasseiosPersonalizadosRoute
+  '/en/': typeof EnIndexRoute
+  '/es/': typeof EsIndexRoute
+  '/fr/': typeof FrIndexRoute
+  '/passeios/': typeof PasseiosIndexRoute
+  '/en/tours/alfama-mouraria-graca': typeof EnToursAlfamaMourariaGracaRoute
+  '/en/tours/custom-tours': typeof EnToursCustomToursRoute
+  '/en/tours/special-experiences': typeof EnToursSpecialExperiencesRoute
+  '/es/paseos/alfama-mouraria-graca': typeof EsPaseosAlfamaMourariaGracaRoute
+  '/es/paseos/experiencias-especiales': typeof EsPaseosExperienciasEspecialesRoute
+  '/es/paseos/personalizados': typeof EsPaseosPersonalizadosRoute
+  '/fr/excursions/alfama-mouraria-graca': typeof FrExcursionsAlfamaMourariaGracaRoute
+  '/fr/excursions/experiences-speciales': typeof FrExcursionsExperiencesSpecialesRoute
+  '/fr/excursions/sur-mesure': typeof FrExcursionsSurMesureRoute
+  '/en/tours/': typeof EnToursIndexRoute
+  '/es/paseos/': typeof EsPaseosIndexRoute
+  '/fr/excursions/': typeof FrExcursionsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/avaliacoes'
+    | '/contactos'
+    | '/cookies'
+    | '/frota'
+    | '/galeria'
+    | '/privacidade'
+    | '/reservas'
+    | '/sobre-nos'
+    | '/termos'
+    | '/en/about-us'
+    | '/en/booking'
+    | '/en/contact'
+    | '/en/cookies'
+    | '/en/fleet'
+    | '/en/gallery'
+    | '/en/privacy'
+    | '/en/reviews'
+    | '/en/terms'
+    | '/es/contacto'
+    | '/es/cookies'
+    | '/es/flota'
+    | '/es/galeria'
+    | '/es/privacidad'
+    | '/es/resenas'
+    | '/es/reservas'
+    | '/es/sobre-nosotros'
+    | '/es/terminos'
+    | '/fr/a-propos'
+    | '/fr/avis'
+    | '/fr/conditions'
+    | '/fr/confidentialite'
+    | '/fr/contact'
+    | '/fr/cookies'
+    | '/fr/flotte'
+    | '/fr/galerie'
+    | '/fr/reservation'
+    | '/passeios/alfama-mouraria-graca'
+    | '/passeios/experiencias-especiais'
+    | '/passeios/personalizados'
+    | '/en/'
+    | '/es/'
+    | '/fr/'
+    | '/passeios/'
+    | '/en/tours/alfama-mouraria-graca'
+    | '/en/tours/custom-tours'
+    | '/en/tours/special-experiences'
+    | '/es/paseos/alfama-mouraria-graca'
+    | '/es/paseos/experiencias-especiales'
+    | '/es/paseos/personalizados'
+    | '/fr/excursions/alfama-mouraria-graca'
+    | '/fr/excursions/experiences-speciales'
+    | '/fr/excursions/sur-mesure'
+    | '/en/tours/'
+    | '/es/paseos/'
+    | '/fr/excursions/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/avaliacoes'
+    | '/contactos'
+    | '/cookies'
+    | '/frota'
+    | '/galeria'
+    | '/privacidade'
+    | '/reservas'
+    | '/sobre-nos'
+    | '/termos'
+    | '/en/about-us'
+    | '/en/booking'
+    | '/en/contact'
+    | '/en/cookies'
+    | '/en/fleet'
+    | '/en/gallery'
+    | '/en/privacy'
+    | '/en/reviews'
+    | '/en/terms'
+    | '/es/contacto'
+    | '/es/cookies'
+    | '/es/flota'
+    | '/es/galeria'
+    | '/es/privacidad'
+    | '/es/resenas'
+    | '/es/reservas'
+    | '/es/sobre-nosotros'
+    | '/es/terminos'
+    | '/fr/a-propos'
+    | '/fr/avis'
+    | '/fr/conditions'
+    | '/fr/confidentialite'
+    | '/fr/contact'
+    | '/fr/cookies'
+    | '/fr/flotte'
+    | '/fr/galerie'
+    | '/fr/reservation'
+    | '/passeios/alfama-mouraria-graca'
+    | '/passeios/experiencias-especiais'
+    | '/passeios/personalizados'
+    | '/en'
+    | '/es'
+    | '/fr'
+    | '/passeios'
+    | '/en/tours/alfama-mouraria-graca'
+    | '/en/tours/custom-tours'
+    | '/en/tours/special-experiences'
+    | '/es/paseos/alfama-mouraria-graca'
+    | '/es/paseos/experiencias-especiales'
+    | '/es/paseos/personalizados'
+    | '/fr/excursions/alfama-mouraria-graca'
+    | '/fr/excursions/experiences-speciales'
+    | '/fr/excursions/sur-mesure'
+    | '/en/tours'
+    | '/es/paseos'
+    | '/fr/excursions'
+  id:
+    | '__root__'
+    | '/'
+    | '/avaliacoes'
+    | '/contactos'
+    | '/cookies'
+    | '/frota'
+    | '/galeria'
+    | '/privacidade'
+    | '/reservas'
+    | '/sobre-nos'
+    | '/termos'
+    | '/en/about-us'
+    | '/en/booking'
+    | '/en/contact'
+    | '/en/cookies'
+    | '/en/fleet'
+    | '/en/gallery'
+    | '/en/privacy'
+    | '/en/reviews'
+    | '/en/terms'
+    | '/es/contacto'
+    | '/es/cookies'
+    | '/es/flota'
+    | '/es/galeria'
+    | '/es/privacidad'
+    | '/es/resenas'
+    | '/es/reservas'
+    | '/es/sobre-nosotros'
+    | '/es/terminos'
+    | '/fr/a-propos'
+    | '/fr/avis'
+    | '/fr/conditions'
+    | '/fr/confidentialite'
+    | '/fr/contact'
+    | '/fr/cookies'
+    | '/fr/flotte'
+    | '/fr/galerie'
+    | '/fr/reservation'
+    | '/passeios/alfama-mouraria-graca'
+    | '/passeios/experiencias-especiais'
+    | '/passeios/personalizados'
+    | '/en/'
+    | '/es/'
+    | '/fr/'
+    | '/passeios/'
+    | '/en/tours/alfama-mouraria-graca'
+    | '/en/tours/custom-tours'
+    | '/en/tours/special-experiences'
+    | '/es/paseos/alfama-mouraria-graca'
+    | '/es/paseos/experiencias-especiales'
+    | '/es/paseos/personalizados'
+    | '/fr/excursions/alfama-mouraria-graca'
+    | '/fr/excursions/experiences-speciales'
+    | '/fr/excursions/sur-mesure'
+    | '/en/tours/'
+    | '/es/paseos/'
+    | '/fr/excursions/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AvaliacoesRoute: typeof AvaliacoesRoute
+  ContactosRoute: typeof ContactosRoute
+  CookiesRoute: typeof CookiesRoute
+  FrotaRoute: typeof FrotaRoute
+  GaleriaRoute: typeof GaleriaRoute
+  PrivacidadeRoute: typeof PrivacidadeRoute
+  ReservasRoute: typeof ReservasRoute
+  SobreNosRoute: typeof SobreNosRoute
+  TermosRoute: typeof TermosRoute
+  EnAboutUsRoute: typeof EnAboutUsRoute
+  EnBookingRoute: typeof EnBookingRoute
+  EnContactRoute: typeof EnContactRoute
+  EnCookiesRoute: typeof EnCookiesRoute
+  EnFleetRoute: typeof EnFleetRoute
+  EnGalleryRoute: typeof EnGalleryRoute
+  EnPrivacyRoute: typeof EnPrivacyRoute
+  EnReviewsRoute: typeof EnReviewsRoute
+  EnTermsRoute: typeof EnTermsRoute
+  EsContactoRoute: typeof EsContactoRoute
+  EsCookiesRoute: typeof EsCookiesRoute
+  EsFlotaRoute: typeof EsFlotaRoute
+  EsGaleriaRoute: typeof EsGaleriaRoute
+  EsPrivacidadRoute: typeof EsPrivacidadRoute
+  EsResenasRoute: typeof EsResenasRoute
+  EsReservasRoute: typeof EsReservasRoute
+  EsSobreNosotrosRoute: typeof EsSobreNosotrosRoute
+  EsTerminosRoute: typeof EsTerminosRoute
+  FrAProposRoute: typeof FrAProposRoute
+  FrAvisRoute: typeof FrAvisRoute
+  FrConditionsRoute: typeof FrConditionsRoute
+  FrConfidentialiteRoute: typeof FrConfidentialiteRoute
+  FrContactRoute: typeof FrContactRoute
+  FrCookiesRoute: typeof FrCookiesRoute
+  FrFlotteRoute: typeof FrFlotteRoute
+  FrGalerieRoute: typeof FrGalerieRoute
+  FrReservationRoute: typeof FrReservationRoute
+  PasseiosAlfamaMourariaGracaRoute: typeof PasseiosAlfamaMourariaGracaRoute
+  PasseiosExperienciasEspeciaisRoute: typeof PasseiosExperienciasEspeciaisRoute
+  PasseiosPersonalizadosRoute: typeof PasseiosPersonalizadosRoute
+  EnIndexRoute: typeof EnIndexRoute
+  EsIndexRoute: typeof EsIndexRoute
+  FrIndexRoute: typeof FrIndexRoute
+  PasseiosIndexRoute: typeof PasseiosIndexRoute
+  EnToursAlfamaMourariaGracaRoute: typeof EnToursAlfamaMourariaGracaRoute
+  EnToursCustomToursRoute: typeof EnToursCustomToursRoute
+  EnToursSpecialExperiencesRoute: typeof EnToursSpecialExperiencesRoute
+  EsPaseosAlfamaMourariaGracaRoute: typeof EsPaseosAlfamaMourariaGracaRoute
+  EsPaseosExperienciasEspecialesRoute: typeof EsPaseosExperienciasEspecialesRoute
+  EsPaseosPersonalizadosRoute: typeof EsPaseosPersonalizadosRoute
+  FrExcursionsAlfamaMourariaGracaRoute: typeof FrExcursionsAlfamaMourariaGracaRoute
+  FrExcursionsExperiencesSpecialesRoute: typeof FrExcursionsExperiencesSpecialesRoute
+  FrExcursionsSurMesureRoute: typeof FrExcursionsSurMesureRoute
+  EnToursIndexRoute: typeof EnToursIndexRoute
+  EsPaseosIndexRoute: typeof EsPaseosIndexRoute
+  FrExcursionsIndexRoute: typeof FrExcursionsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +775,451 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/avaliacoes': {
+      id: '/avaliacoes'
+      path: '/avaliacoes'
+      fullPath: '/avaliacoes'
+      preLoaderRoute: typeof AvaliacoesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contactos': {
+      id: '/contactos'
+      path: '/contactos'
+      fullPath: '/contactos'
+      preLoaderRoute: typeof ContactosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cookies': {
+      id: '/cookies'
+      path: '/cookies'
+      fullPath: '/cookies'
+      preLoaderRoute: typeof CookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/frota': {
+      id: '/frota'
+      path: '/frota'
+      fullPath: '/frota'
+      preLoaderRoute: typeof FrotaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/galeria': {
+      id: '/galeria'
+      path: '/galeria'
+      fullPath: '/galeria'
+      preLoaderRoute: typeof GaleriaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacidade': {
+      id: '/privacidade'
+      path: '/privacidade'
+      fullPath: '/privacidade'
+      preLoaderRoute: typeof PrivacidadeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reservas': {
+      id: '/reservas'
+      path: '/reservas'
+      fullPath: '/reservas'
+      preLoaderRoute: typeof ReservasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sobre-nos': {
+      id: '/sobre-nos'
+      path: '/sobre-nos'
+      fullPath: '/sobre-nos'
+      preLoaderRoute: typeof SobreNosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/termos': {
+      id: '/termos'
+      path: '/termos'
+      fullPath: '/termos'
+      preLoaderRoute: typeof TermosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/': {
+      id: '/en/'
+      path: '/en'
+      fullPath: '/en/'
+      preLoaderRoute: typeof EnIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/about-us': {
+      id: '/en/about-us'
+      path: '/en/about-us'
+      fullPath: '/en/about-us'
+      preLoaderRoute: typeof EnAboutUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/booking': {
+      id: '/en/booking'
+      path: '/en/booking'
+      fullPath: '/en/booking'
+      preLoaderRoute: typeof EnBookingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/contact': {
+      id: '/en/contact'
+      path: '/en/contact'
+      fullPath: '/en/contact'
+      preLoaderRoute: typeof EnContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/cookies': {
+      id: '/en/cookies'
+      path: '/en/cookies'
+      fullPath: '/en/cookies'
+      preLoaderRoute: typeof EnCookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/fleet': {
+      id: '/en/fleet'
+      path: '/en/fleet'
+      fullPath: '/en/fleet'
+      preLoaderRoute: typeof EnFleetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/gallery': {
+      id: '/en/gallery'
+      path: '/en/gallery'
+      fullPath: '/en/gallery'
+      preLoaderRoute: typeof EnGalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/privacy': {
+      id: '/en/privacy'
+      path: '/en/privacy'
+      fullPath: '/en/privacy'
+      preLoaderRoute: typeof EnPrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/reviews': {
+      id: '/en/reviews'
+      path: '/en/reviews'
+      fullPath: '/en/reviews'
+      preLoaderRoute: typeof EnReviewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/terms': {
+      id: '/en/terms'
+      path: '/en/terms'
+      fullPath: '/en/terms'
+      preLoaderRoute: typeof EnTermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/': {
+      id: '/es/'
+      path: '/es'
+      fullPath: '/es/'
+      preLoaderRoute: typeof EsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/contacto': {
+      id: '/es/contacto'
+      path: '/es/contacto'
+      fullPath: '/es/contacto'
+      preLoaderRoute: typeof EsContactoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/cookies': {
+      id: '/es/cookies'
+      path: '/es/cookies'
+      fullPath: '/es/cookies'
+      preLoaderRoute: typeof EsCookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/flota': {
+      id: '/es/flota'
+      path: '/es/flota'
+      fullPath: '/es/flota'
+      preLoaderRoute: typeof EsFlotaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/galeria': {
+      id: '/es/galeria'
+      path: '/es/galeria'
+      fullPath: '/es/galeria'
+      preLoaderRoute: typeof EsGaleriaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/privacidad': {
+      id: '/es/privacidad'
+      path: '/es/privacidad'
+      fullPath: '/es/privacidad'
+      preLoaderRoute: typeof EsPrivacidadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/resenas': {
+      id: '/es/resenas'
+      path: '/es/resenas'
+      fullPath: '/es/resenas'
+      preLoaderRoute: typeof EsResenasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/reservas': {
+      id: '/es/reservas'
+      path: '/es/reservas'
+      fullPath: '/es/reservas'
+      preLoaderRoute: typeof EsReservasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/sobre-nosotros': {
+      id: '/es/sobre-nosotros'
+      path: '/es/sobre-nosotros'
+      fullPath: '/es/sobre-nosotros'
+      preLoaderRoute: typeof EsSobreNosotrosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/terminos': {
+      id: '/es/terminos'
+      path: '/es/terminos'
+      fullPath: '/es/terminos'
+      preLoaderRoute: typeof EsTerminosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/': {
+      id: '/fr/'
+      path: '/fr'
+      fullPath: '/fr/'
+      preLoaderRoute: typeof FrIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/a-propos': {
+      id: '/fr/a-propos'
+      path: '/fr/a-propos'
+      fullPath: '/fr/a-propos'
+      preLoaderRoute: typeof FrAProposRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/avis': {
+      id: '/fr/avis'
+      path: '/fr/avis'
+      fullPath: '/fr/avis'
+      preLoaderRoute: typeof FrAvisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/conditions': {
+      id: '/fr/conditions'
+      path: '/fr/conditions'
+      fullPath: '/fr/conditions'
+      preLoaderRoute: typeof FrConditionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/confidentialite': {
+      id: '/fr/confidentialite'
+      path: '/fr/confidentialite'
+      fullPath: '/fr/confidentialite'
+      preLoaderRoute: typeof FrConfidentialiteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/contact': {
+      id: '/fr/contact'
+      path: '/fr/contact'
+      fullPath: '/fr/contact'
+      preLoaderRoute: typeof FrContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/cookies': {
+      id: '/fr/cookies'
+      path: '/fr/cookies'
+      fullPath: '/fr/cookies'
+      preLoaderRoute: typeof FrCookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/flotte': {
+      id: '/fr/flotte'
+      path: '/fr/flotte'
+      fullPath: '/fr/flotte'
+      preLoaderRoute: typeof FrFlotteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/galerie': {
+      id: '/fr/galerie'
+      path: '/fr/galerie'
+      fullPath: '/fr/galerie'
+      preLoaderRoute: typeof FrGalerieRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/reservation': {
+      id: '/fr/reservation'
+      path: '/fr/reservation'
+      fullPath: '/fr/reservation'
+      preLoaderRoute: typeof FrReservationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/passeios/': {
+      id: '/passeios/'
+      path: '/passeios'
+      fullPath: '/passeios/'
+      preLoaderRoute: typeof PasseiosIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/passeios/alfama-mouraria-graca': {
+      id: '/passeios/alfama-mouraria-graca'
+      path: '/passeios/alfama-mouraria-graca'
+      fullPath: '/passeios/alfama-mouraria-graca'
+      preLoaderRoute: typeof PasseiosAlfamaMourariaGracaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/passeios/experiencias-especiais': {
+      id: '/passeios/experiencias-especiais'
+      path: '/passeios/experiencias-especiais'
+      fullPath: '/passeios/experiencias-especiais'
+      preLoaderRoute: typeof PasseiosExperienciasEspeciaisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/passeios/personalizados': {
+      id: '/passeios/personalizados'
+      path: '/passeios/personalizados'
+      fullPath: '/passeios/personalizados'
+      preLoaderRoute: typeof PasseiosPersonalizadosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/tours/': {
+      id: '/en/tours/'
+      path: '/en/tours'
+      fullPath: '/en/tours/'
+      preLoaderRoute: typeof EnToursIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/tours/alfama-mouraria-graca': {
+      id: '/en/tours/alfama-mouraria-graca'
+      path: '/en/tours/alfama-mouraria-graca'
+      fullPath: '/en/tours/alfama-mouraria-graca'
+      preLoaderRoute: typeof EnToursAlfamaMourariaGracaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/tours/custom-tours': {
+      id: '/en/tours/custom-tours'
+      path: '/en/tours/custom-tours'
+      fullPath: '/en/tours/custom-tours'
+      preLoaderRoute: typeof EnToursCustomToursRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/tours/special-experiences': {
+      id: '/en/tours/special-experiences'
+      path: '/en/tours/special-experiences'
+      fullPath: '/en/tours/special-experiences'
+      preLoaderRoute: typeof EnToursSpecialExperiencesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/paseos/': {
+      id: '/es/paseos/'
+      path: '/es/paseos'
+      fullPath: '/es/paseos/'
+      preLoaderRoute: typeof EsPaseosIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/paseos/alfama-mouraria-graca': {
+      id: '/es/paseos/alfama-mouraria-graca'
+      path: '/es/paseos/alfama-mouraria-graca'
+      fullPath: '/es/paseos/alfama-mouraria-graca'
+      preLoaderRoute: typeof EsPaseosAlfamaMourariaGracaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/paseos/experiencias-especiales': {
+      id: '/es/paseos/experiencias-especiales'
+      path: '/es/paseos/experiencias-especiales'
+      fullPath: '/es/paseos/experiencias-especiales'
+      preLoaderRoute: typeof EsPaseosExperienciasEspecialesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/paseos/personalizados': {
+      id: '/es/paseos/personalizados'
+      path: '/es/paseos/personalizados'
+      fullPath: '/es/paseos/personalizados'
+      preLoaderRoute: typeof EsPaseosPersonalizadosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/excursions/': {
+      id: '/fr/excursions/'
+      path: '/fr/excursions'
+      fullPath: '/fr/excursions/'
+      preLoaderRoute: typeof FrExcursionsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/excursions/alfama-mouraria-graca': {
+      id: '/fr/excursions/alfama-mouraria-graca'
+      path: '/fr/excursions/alfama-mouraria-graca'
+      fullPath: '/fr/excursions/alfama-mouraria-graca'
+      preLoaderRoute: typeof FrExcursionsAlfamaMourariaGracaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/excursions/experiences-speciales': {
+      id: '/fr/excursions/experiences-speciales'
+      path: '/fr/excursions/experiences-speciales'
+      fullPath: '/fr/excursions/experiences-speciales'
+      preLoaderRoute: typeof FrExcursionsExperiencesSpecialesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fr/excursions/sur-mesure': {
+      id: '/fr/excursions/sur-mesure'
+      path: '/fr/excursions/sur-mesure'
+      fullPath: '/fr/excursions/sur-mesure'
+      preLoaderRoute: typeof FrExcursionsSurMesureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AvaliacoesRoute: AvaliacoesRoute,
+  ContactosRoute: ContactosRoute,
+  CookiesRoute: CookiesRoute,
+  FrotaRoute: FrotaRoute,
+  GaleriaRoute: GaleriaRoute,
+  PrivacidadeRoute: PrivacidadeRoute,
+  ReservasRoute: ReservasRoute,
+  SobreNosRoute: SobreNosRoute,
+  TermosRoute: TermosRoute,
+  EnAboutUsRoute: EnAboutUsRoute,
+  EnBookingRoute: EnBookingRoute,
+  EnContactRoute: EnContactRoute,
+  EnCookiesRoute: EnCookiesRoute,
+  EnFleetRoute: EnFleetRoute,
+  EnGalleryRoute: EnGalleryRoute,
+  EnPrivacyRoute: EnPrivacyRoute,
+  EnReviewsRoute: EnReviewsRoute,
+  EnTermsRoute: EnTermsRoute,
+  EsContactoRoute: EsContactoRoute,
+  EsCookiesRoute: EsCookiesRoute,
+  EsFlotaRoute: EsFlotaRoute,
+  EsGaleriaRoute: EsGaleriaRoute,
+  EsPrivacidadRoute: EsPrivacidadRoute,
+  EsResenasRoute: EsResenasRoute,
+  EsReservasRoute: EsReservasRoute,
+  EsSobreNosotrosRoute: EsSobreNosotrosRoute,
+  EsTerminosRoute: EsTerminosRoute,
+  FrAProposRoute: FrAProposRoute,
+  FrAvisRoute: FrAvisRoute,
+  FrConditionsRoute: FrConditionsRoute,
+  FrConfidentialiteRoute: FrConfidentialiteRoute,
+  FrContactRoute: FrContactRoute,
+  FrCookiesRoute: FrCookiesRoute,
+  FrFlotteRoute: FrFlotteRoute,
+  FrGalerieRoute: FrGalerieRoute,
+  FrReservationRoute: FrReservationRoute,
+  PasseiosAlfamaMourariaGracaRoute: PasseiosAlfamaMourariaGracaRoute,
+  PasseiosExperienciasEspeciaisRoute: PasseiosExperienciasEspeciaisRoute,
+  PasseiosPersonalizadosRoute: PasseiosPersonalizadosRoute,
+  EnIndexRoute: EnIndexRoute,
+  EsIndexRoute: EsIndexRoute,
+  FrIndexRoute: FrIndexRoute,
+  PasseiosIndexRoute: PasseiosIndexRoute,
+  EnToursAlfamaMourariaGracaRoute: EnToursAlfamaMourariaGracaRoute,
+  EnToursCustomToursRoute: EnToursCustomToursRoute,
+  EnToursSpecialExperiencesRoute: EnToursSpecialExperiencesRoute,
+  EsPaseosAlfamaMourariaGracaRoute: EsPaseosAlfamaMourariaGracaRoute,
+  EsPaseosExperienciasEspecialesRoute: EsPaseosExperienciasEspecialesRoute,
+  EsPaseosPersonalizadosRoute: EsPaseosPersonalizadosRoute,
+  FrExcursionsAlfamaMourariaGracaRoute: FrExcursionsAlfamaMourariaGracaRoute,
+  FrExcursionsExperiencesSpecialesRoute: FrExcursionsExperiencesSpecialesRoute,
+  FrExcursionsSurMesureRoute: FrExcursionsSurMesureRoute,
+  EnToursIndexRoute: EnToursIndexRoute,
+  EsPaseosIndexRoute: EsPaseosIndexRoute,
+  FrExcursionsIndexRoute: FrExcursionsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -1,0 +1,235 @@
+|-- .env.example
+|-- .gitignore
+|-- .lovable
+    |-- plan
+        |-- tuktukpedrolisbon-lisbon-premium-private-tours-2026-12-03.md
+    |-- project.json
+|-- .prettierignore
+|-- .prettierrc
+|-- .vercelignore
+|-- bun.lock
+|-- bunfig.toml
+|-- components.json
+|-- DEPLOY-VERCEL.md
+|-- drizzle
+    |-- migrations
+        |-- meta
+            |-- _journal.json
+    |-- schema.ts
+|-- eslint.config.js
+|-- estrutura_das_imagens.txt
+|-- EXEMPLO-USO-IMAGENS.tsx
+|-- IMAGEM-MAPEAMENTO.md
+|-- package.json
+|-- pasta-md
+    |-- AGENTS.md
+    |-- IMAGEM-MAPEAMENTO.md
+|-- public
+    |-- favicon.ico
+    |-- imagens
+    |-- images
+        |-- mapeamento.json
+        |-- shared
+            |-- .gitkeep
+            |-- frota
+                |-- .gitkeep
+            |-- galeria
+                |-- .gitkeep
+                |-- views-01.webp
+            |-- hero
+                |-- .gitkeep
+                |-- home-hero.jpg
+                |-- views-01.webp
+            |-- icons
+                |-- .gitkeep
+            |-- logo
+                |-- .gitkeep
+            |-- maps
+                |-- .gitkeep
+            |-- passeios
+                |-- .gitkeep
+                |-- alfama-mouraria-graca
+                    |-- .gitkeep
+                    |-- gallery
+                        |-- .gitkeep
+                |-- experiencias-especiais
+                    |-- .gitkeep
+                |-- personalizados
+                    |-- .gitkeep
+            |-- pedro
+                |-- .gitkeep
+                |-- pedro_junto_tuk-tuk.webp
+    |-- robots.txt
+    |-- sitemap.xml
+|-- README.md
+|-- src
+    |-- components
+        |-- site
+            |-- chrome.tsx
+            |-- forms.tsx
+            |-- page-hero.tsx
+            |-- primitives.tsx
+        |-- ui
+            |-- accordion.tsx
+            |-- alert-dialog.tsx
+            |-- alert.tsx
+            |-- aspect-ratio.tsx
+            |-- avatar.tsx
+            |-- badge.tsx
+            |-- breadcrumb.tsx
+            |-- button.tsx
+            |-- calendar.tsx
+            |-- card.tsx
+            |-- carousel.tsx
+            |-- chart.tsx
+            |-- checkbox.tsx
+            |-- collapsible.tsx
+            |-- command.tsx
+            |-- context-menu.tsx
+            |-- dialog.tsx
+            |-- drawer.tsx
+            |-- dropdown-menu.tsx
+            |-- form.tsx
+            |-- hover-card.tsx
+            |-- input-otp.tsx
+            |-- input.tsx
+            |-- label.tsx
+            |-- menubar.tsx
+            |-- navigation-menu.tsx
+            |-- pagination.tsx
+            |-- popover.tsx
+            |-- progress.tsx
+            |-- radio-group.tsx
+            |-- resizable.tsx
+            |-- scroll-area.tsx
+            |-- select.tsx
+            |-- separator.tsx
+            |-- sheet.tsx
+            |-- sidebar.tsx
+            |-- skeleton.tsx
+            |-- slider.tsx
+            |-- sonner.tsx
+            |-- switch.tsx
+            |-- table.tsx
+            |-- tabs.tsx
+            |-- textarea.tsx
+            |-- toggle-group.tsx
+            |-- toggle.tsx
+            |-- tooltip.tsx
+    |-- hooks
+        |-- use-mobile.tsx
+    |-- i18n
+        |-- en.ts
+        |-- es.ts
+        |-- fr.ts
+        |-- index.ts
+        |-- paths.ts
+        |-- pt.ts
+    |-- integrations
+        |-- supabase
+            |-- auth-attacher.ts
+            |-- auth-middleware.ts
+            |-- client.server.ts
+            |-- client.ts
+            |-- cron-auth.ts
+            |-- previewAuthStorage.ts
+            |-- types.ts
+    |-- lib
+        |-- error-capture.ts
+        |-- error-page.ts
+        |-- images.ts
+        |-- lovable-error-reporting.ts
+        |-- seo.ts
+        |-- site.ts
+        |-- utils.ts
+        |-- whatsapp.ts
+    |-- pages
+        |-- about.tsx
+        |-- booking.tsx
+        |-- contact.tsx
+        |-- fleet.tsx
+        |-- gallery.tsx
+        |-- home.tsx
+        |-- legal.tsx
+        |-- reviews.tsx
+        |-- tour-detail.tsx
+        |-- tours.tsx
+    |-- router.tsx
+    |-- routes
+        |-- __root.tsx
+        |-- avaliacoes.tsx
+        |-- contactos.tsx
+        |-- cookies.tsx
+        |-- en
+            |-- about-us.tsx
+            |-- booking.tsx
+            |-- contact.tsx
+            |-- cookies.tsx
+            |-- fleet.tsx
+            |-- gallery.tsx
+            |-- index.tsx
+            |-- privacy.tsx
+            |-- reviews.tsx
+            |-- terms.tsx
+            |-- tours
+                |-- alfama-mouraria-graca.tsx
+                |-- custom-tours.tsx
+                |-- index.tsx
+                |-- special-experiences.tsx
+        |-- es
+            |-- contacto.tsx
+            |-- cookies.tsx
+            |-- flota.tsx
+            |-- galeria.tsx
+            |-- index.tsx
+            |-- paseos
+                |-- alfama-mouraria-graca.tsx
+                |-- experiencias-especiales.tsx
+                |-- index.tsx
+                |-- personalizados.tsx
+            |-- privacidad.tsx
+            |-- resenas.tsx
+            |-- reservas.tsx
+            |-- sobre-nosotros.tsx
+            |-- terminos.tsx
+        |-- fr
+            |-- a-propos.tsx
+            |-- avis.tsx
+            |-- conditions.tsx
+            |-- confidentialite.tsx
+            |-- contact.tsx
+            |-- cookies.tsx
+            |-- excursions
+                |-- alfama-mouraria-graca.tsx
+                |-- experiences-speciales.tsx
+                |-- index.tsx
+                |-- sur-mesure.tsx
+            |-- flotte.tsx
+            |-- galerie.tsx
+            |-- index.tsx
+            |-- reservation.tsx
+        |-- frota.tsx
+        |-- galeria.tsx
+        |-- index.tsx
+        |-- passeios
+            |-- alfama-mouraria-graca.tsx
+            |-- experiencias-especiais.tsx
+            |-- index.tsx
+            |-- personalizados.tsx
+        |-- privacidade.tsx
+        |-- README.md
+        |-- reservas.tsx
+        |-- sobre-nos.tsx
+        |-- termos.tsx
+    |-- routeTree.gen.ts
+    |-- server.ts
+    |-- start.ts
+    |-- styles.css
+    |-- test
+        |-- app-routing.test.tsx
+        |-- setup.ts
+|-- supabase
+    |-- config.toml
+|-- tsconfig.json
+|-- vite.config.ts
+|-- vitest.config.ts

@@ -10,6 +10,9 @@ export const getRouter = () => {
     routeTree,
     context: { queryClient },
     scrollRestoration: true,
+    // Every canonical URL in src/i18n/paths.ts ends with a slash, so keep it that way:
+    // otherwise every internal link 307-redirects to the slash-less variant.
+    trailingSlash: "always",
     // Lets Query own freshness; set caching defaults on the QueryClient, not the router.
     defaultPreloadStaleTime: 0,
   });

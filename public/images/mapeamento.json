@@ -1,0 +1,234 @@
+{
+  "info": "Todas as imagens são compartilhadas entre todos os idiomas (PT, EN, ES, FR). Apenas os textos (alt) mudam.",
+  "páginas": {
+    "/": {
+      "hero": {
+        "imagem": "/images/shared/hero/home-hero.jpg",
+        "alt": {
+          "pt": "TukTuk Pedro Lisbon - Passeios em Lisboa",
+          "en": "TukTuk Pedro Lisbon - Tours in Lisbon",
+          "es": "TukTuk Pedro Lisbon - Paseos en Lisboa",
+          "fr": "TukTuk Pedro Lisbon - Excursions à Lisbonne"
+        },
+        "dimensoes": "1920x1080"
+      },
+      "logo": {
+        "imagem": "/images/shared/logo/logo.png",
+        "alt": {
+          "pt": "Logo TukTuk Pedro Lisbon",
+          "en": "TukTuk Pedro Lisbon Logo",
+          "es": "Logo TukTuk Pedro Lisbon",
+          "fr": "Logo TukTuk Pedro Lisbon"
+        },
+        "dimensoes": "300x150"
+      }
+    },
+    "/sobre-nos": {
+      "hero": {
+        "imagem": "/images/shared/hero/about-hero.jpg",
+        "alt": {
+          "pt": "Sobre nós - TukTuk Pedro Lisbon",
+          "en": "About Us - TukTuk Pedro Lisbon",
+          "es": "Sobre nosotros - TukTuk Pedro Lisbon",
+          "fr": "À propos de nous - TukTuk Pedro Lisbon"
+        },
+        "dimensoes": "1920x1080"
+      },
+      "pedro-photo": {
+        "imagem": "/images/shared/pedro/pedro.jpg",
+        "alt": {
+          "pt": "Pedro - Guia TukTuk Lisbon",
+          "en": "Pedro - TukTuk Lisbon Guide",
+          "es": "Pedro - Guía TukTuk Lisboa",
+          "fr": "Pedro - Guide TukTuk Lisbonne"
+        },
+        "dimensoes": "400x400"
+      }
+    },
+    "/passeios": {
+      "hero": {
+        "imagem": "/images/shared/hero/tours-hero.jpg",
+        "alt": {
+          "pt": "Nossos passeios em Lisboa",
+          "en": "Our tours in Lisbon",
+          "es": "Nuestros paseos en Lisboa",
+          "fr": "Nos excursions à Lisbonne"
+        },
+        "dimensoes": "1920x1080"
+      }
+    },
+    "/passeios/alfama-mouraria-graca": {
+      "hero": {
+        "imagem": "/images/shared/passeios/alfama-mouraria-graca/hero.jpg",
+        "alt": {
+          "pt": "Tour Alfama, Mouraria e Graça",
+          "en": "Alfama, Mouraria and Graça Tour",
+          "es": "Paseo por Alfama, Mouraria y Graça",
+          "fr": "Excursion Alfama, Mouraria et Graça"
+        },
+        "dimensoes": "1920x1080"
+      },
+      "gallery": [
+        {
+          "imagem": "/images/shared/passeios/alfama-mouraria-graca/gallery/01.jpg",
+          "alt": {
+            "pt": "Vista de Alfama",
+            "en": "Alfama View",
+            "es": "Vista de Alfama",
+            "fr": "Vue sur Alfama"
+          }
+        },
+        {
+          "imagem": "/images/shared/passeios/alfama-mouraria-graca/gallery/02.jpg",
+          "alt": {
+            "pt": "Castelo de São Jorge",
+            "en": "São Jorge Castle",
+            "es": "Castillo de San Jorge",
+            "fr": "Château de Saint-Georges"
+          }
+        },
+        {
+          "imagem": "/images/shared/passeios/alfama-mouraria-graca/gallery/03.jpg",
+          "alt": {
+            "pt": "Rua típica de Alfama",
+            "en": "Typical Alfama street",
+            "es": "Calle típica de Alfama",
+            "fr": "Rue typique d'Alfama"
+          }
+        }
+      ]
+    },
+    "/passeios/experiencias-especiais": {
+      "hero": {
+        "imagem": "/images/shared/passeios/experiencias-especiais/hero.jpg",
+        "alt": {
+          "pt": "Experiências especiais em Lisboa",
+          "en": "Special experiences in Lisbon",
+          "es": "Experiencias especiales en Lisboa",
+          "fr": "Expériences spéciales à Lisbonne"
+        },
+        "dimensoes": "1920x1080"
+      }
+    },
+    "/passeios/personalizados": {
+      "hero": {
+        "imagem": "/images/shared/passeios/personalizados/hero.jpg",
+        "alt": {
+          "pt": "Passeios personalizados em Lisboa",
+          "en": "Custom tours in Lisbon",
+          "es": "Paseos personalizados en Lisboa",
+          "fr": "Excursions sur mesure à Lisbonne"
+        },
+        "dimensoes": "1920x1080"
+      }
+    },
+    "/frota": {
+      "hero": {
+        "imagem": "/images/shared/hero/fleet-hero.jpg",
+        "alt": {
+          "pt": "Nossa frota de TukTuks",
+          "en": "Our TukTuk fleet",
+          "es": "Nuestra flota de TukTuks",
+          "fr": "Notre flotte de TukTuks"
+        },
+        "dimensoes": "1920x1080"
+      },
+      "tuk1": {
+        "imagem": "/images/shared/frota/tuk1.jpg",
+        "alt": {
+          "pt": "TukTuk Pedro 1",
+          "en": "TukTuk Pedro 1",
+          "es": "TukTuk Pedro 1",
+          "fr": "TukTuk Pedro 1"
+        }
+      },
+      "tuk2": {
+        "imagem": "/images/shared/frota/tuk2.jpg",
+        "alt": {
+          "pt": "TukTuk Pedro 2",
+          "en": "TukTuk Pedro 2",
+          "es": "TukTuk Pedro 2",
+          "fr": "TukTuk Pedro 2"
+        }
+      }
+    },
+    "/galeria": {
+      "hero": {
+        "imagem": "/images/shared/hero/gallery-hero.jpg",
+        "alt": {
+          "pt": "Galeria de fotos",
+          "en": "Photo Gallery",
+          "es": "Galería de fotos",
+          "fr": "Galerie de photos"
+        },
+        "dimensoes": "1920x1080"
+      },
+      "images": [
+        {
+          "imagem": "/images/shared/galeria/01.jpg",
+          "alt": {
+            "pt": "Foto 1 da galeria",
+            "en": "Gallery photo 1",
+            "es": "Foto 1 de la galería",
+            "fr": "Photo 1 de la galerie"
+          }
+        },
+        {
+          "imagem": "/images/shared/galeria/02.jpg",
+          "alt": {
+            "pt": "Foto 2 da galeria",
+            "en": "Gallery photo 2",
+            "es": "Foto 2 de la galería",
+            "fr": "Photo 2 de la galerie"
+          }
+        }
+      ]
+    },
+    "/reservas": {
+      "hero": {
+        "imagem": "/images/shared/hero/booking-hero.jpg",
+        "alt": {
+          "pt": "Faça sua reserva",
+          "en": "Make your booking",
+          "es": "Haga su reserva",
+          "fr": "Faites votre réservation"
+        },
+        "dimensoes": "1920x1080"
+      }
+    },
+    "/contactos": {
+      "hero": {
+        "imagem": "/images/shared/hero/contact-hero.jpg",
+        "alt": {
+          "pt": "Entre em contacto",
+          "en": "Contact us",
+          "es": "Contáctenos",
+          "fr": "Contactez-nous"
+        },
+        "dimensoes": "1920x1080"
+      },
+      "map": {
+        "imagem": "/images/shared/maps/lisbon-map.jpg",
+        "alt": {
+          "pt": "Mapa de Lisboa - Localização",
+          "en": "Lisbon map - Location",
+          "es": "Mapa de Lisboa - Ubicación",
+          "fr": "Carte de Lisbonne - Emplacement"
+        },
+        "dimensoes": "1200x800"
+      }
+    },
+    "/avaliacoes": {
+      "hero": {
+        "imagem": "/images/shared/hero/reviews-hero.jpg",
+        "alt": {
+          "pt": "Avaliações de clientes",
+          "en": "Customer reviews",
+          "es": "Reseñas de clientes",
+          "fr": "Avis clients"
+        },
+        "dimensoes": "1920x1080"
+      }
+    }
+  }
+}

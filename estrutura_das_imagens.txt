@@ -1,0 +1,19 @@
+public/
+└── images/
+    ├── shared/              # Imagens compartilhadas (todos os idiomas)
+    ├── pt/                  # Imagens específicas - Português
+    │   ├── passeios/
+    │   ├── frota/
+    │   └── galeria/
+    ├── en/                  # Imagens específicas - Inglês
+    │   ├── tours/
+    │   ├── fleet/
+    │   └── gallery/
+    ├── es/                  # Imagens específicas - Espanhol
+    │   ├── paseos/
+    │   ├── flota/
+    │   └── galeria/
+    └── fr/                  # Imagens específicas - Francês
+        ├── excursions/
+        ├── flotte/
+        └── galerie/
