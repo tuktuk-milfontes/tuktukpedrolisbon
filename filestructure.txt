@@ -25,7 +25,6 @@
     |-- AGENTS.md
     |-- IMAGEM-MAPEAMENTO.md
 |-- public
-    |-- favicon.ico
     |-- imagens
     |-- images
         |-- mapeamento.json
@@ -44,6 +43,7 @@
                 |-- .gitkeep
             |-- logo
                 |-- .gitkeep
+                |-- logo.png
             |-- maps
                 |-- .gitkeep
             |-- passeios

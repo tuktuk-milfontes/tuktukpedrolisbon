@@ -23,7 +23,9 @@ export function HomePage({ lang }: { lang: Lang }) {
 
   const galleryItems: LightboxItem[] = d.gallery.categories.flatMap((category) =>
     category.items.map((item, itemIndex) => ({
-      src: photos[`gallery${category.id.charAt(0).toUpperCase()}${category.id.slice(1)}${itemIndex + 1}` as keyof typeof photos],
+      src: photos[
+        `gallery${category.id.charAt(0).toUpperCase()}${category.id.slice(1)}${itemIndex + 1}` as keyof typeof photos
+      ],
       alt: item.alt,
     })),
   );
@@ -45,9 +47,9 @@ export function HomePage({ lang }: { lang: Lang }) {
         )}
         <div
           aria-hidden
-          className="absolute inset-0 bg-gradient-to-t from-navy-deep via-navy-deep/55 to-navy-deep/25"
+          className="absolute inset-0 bg-gradient-to-t from-navy-deep/40 via-navy-deep/20 to-navy-deep/10"
         />
-        <div aria-hidden className="pattern-diag absolute inset-0 opacity-40" />
+        <div aria-hidden className="pattern-diag absolute inset-0 opacity-20" />
 
         <div className="container-x relative pb-12 pt-32 md:pb-16">
           <p className="eyebrow rise rise-1 flex items-center gap-3 text-white/60">
@@ -85,7 +87,10 @@ export function HomePage({ lang }: { lang: Lang }) {
 
           <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-2.5 border-t border-white/15 pt-6">
             {d.badges.map((badge) => (
-              <li key={badge} className="flex items-center gap-2 text-[0.72rem] uppercase tracking-[0.12em] text-white/60">
+              <li
+                key={badge}
+                className="flex items-center gap-2 text-[0.72rem] uppercase tracking-[0.12em] text-white/60"
+              >
                 <Check className="h-3.5 w-3.5 text-gold" strokeWidth={2.5} />
                 {badge}
               </li>
@@ -112,7 +117,10 @@ export function HomePage({ lang }: { lang: Lang }) {
             </h2>
             <div className="mt-6 space-y-4">
               {d.home.experience.body.map((paragraph) => (
-                <p key={paragraph.slice(0, 24)} className="text-pretty leading-relaxed text-muted-foreground">
+                <p
+                  key={paragraph.slice(0, 24)}
+                  className="text-pretty leading-relaxed text-muted-foreground"
+                >
                   {paragraph}
                 </p>
               ))}
@@ -121,7 +129,9 @@ export function HomePage({ lang }: { lang: Lang }) {
               {d.home.experience.points.map((point) => (
                 <li key={point.title} className="border-t border-navy/12 pt-3">
                   <p className="font-display text-lg text-navy">{point.title}</p>
-                  <p className="mt-1 text-[0.8rem] leading-snug text-muted-foreground">{point.text}</p>
+                  <p className="mt-1 text-[0.8rem] leading-snug text-muted-foreground">
+                    {point.text}
+                  </p>
                 </li>
               ))}
             </ul>
@@ -256,7 +266,10 @@ export function HomePage({ lang }: { lang: Lang }) {
             </h2>
             <div className="mt-6 space-y-4">
               {d.home.guide.body.map((paragraph) => (
-                <p key={paragraph.slice(0, 24)} className="text-pretty leading-relaxed text-white/70">
+                <p
+                  key={paragraph.slice(0, 24)}
+                  className="text-pretty leading-relaxed text-white/70"
+                >
                   {paragraph}
                 </p>
               ))}

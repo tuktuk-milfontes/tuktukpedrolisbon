@@ -13,24 +13,11 @@ import { navPages, pagePath, paths, type NavPageKey, type PageKey } from "@/i18n
 
 function Wordmark({ tone = "dark" }: { tone?: "dark" | "light" }) {
   return (
-    <span className="flex flex-col leading-none">
-      <span
-        className={cn(
-          "font-display text-[1.35rem] tracking-tight",
-          tone === "light" ? "text-white" : "text-navy",
-        )}
-      >
-        Tuktukpedro<span className="italic">lisbon</span>
-      </span>
-      <span
-        className={cn(
-          "mt-1 text-[0.5rem] font-semibold uppercase tracking-[0.34em]",
-          tone === "light" ? "text-white/60" : "text-navy/50",
-        )}
-      >
-        Premium Private Tours
-      </span>
-    </span>
+    <img
+      src="/images/shared/logo/logo.png"
+      alt="TukTuk Pedro Lisbon"
+      className="h-24 w-auto object-contain"
+    />
   );
 }
 
@@ -123,48 +110,40 @@ export function SiteHeader({ page, lang }: { page: PageKey; lang: Lang }) {
             : "border-b border-transparent bg-gradient-to-b from-navy-deep/55 to-transparent",
         )}
       >
-        <div className="container-x flex h-[68px] items-center justify-between gap-6 md:h-[76px]">
+        <div className="container-x flex h-[72px] items-center justify-between gap-6 md:h-[80px]">
           <a href={pagePath("home", lang)} aria-label={site.brand} className="shrink-0">
             <Wordmark tone={tone} />
           </a>
 
           <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">
-            {navPages.map((item) => (
+            {(["home", ...navPages] as NavPageKey[]).map((item) => (
               <a
                 key={item}
                 href={pagePath(item, lang)}
                 aria-current={item === page ? "page" : undefined}
                 className={cn(
                   "relative text-[0.82rem] font-medium tracking-wide transition-colors",
-                  tone === "light" ? "text-white/80 hover:text-white" : "text-navy/70 hover:text-navy",
+                  tone === "light"
+                    ? "text-white/80 hover:text-white"
+                    : "text-navy/70 hover:text-navy",
                   item === page && (tone === "light" ? "text-white" : "text-navy"),
                 )}
               >
                 {d.nav[item]}
                 {item === page ? (
-                  <span
-                    aria-hidden
-                    className="absolute -bottom-1.5 left-0 h-px w-full bg-gold"
-                  />
+                  <span aria-hidden className="absolute -bottom-1.5 left-0 h-px w-full bg-gold" />
                 ) : null}
               </a>
             ))}
           </nav>
 
           <div className="flex items-center gap-3 md:gap-4">
-            <LanguageSwitcher
-              page={page}
-              lang={lang}
-              tone={tone}
-              className="hidden sm:flex"
-            />
+            <LanguageSwitcher page={page} lang={lang} tone={tone} className="hidden sm:flex" />
             <a
               href={pagePath("booking", lang)}
               className={cn(
                 "hidden items-center gap-1.5 rounded-full px-5 py-2.5 text-[0.74rem] font-semibold uppercase tracking-[0.14em] transition-all sm:inline-flex",
-                solid
-                  ? "bg-navy text-white hover:bg-azul"
-                  : "bg-white text-navy hover:bg-white/90",
+                solid ? "bg-navy text-white hover:bg-azul" : "bg-white text-navy hover:bg-white/90",
               )}
             >
               {d.nav.bookNow}
@@ -209,7 +188,7 @@ export function SiteHeader({ page, lang }: { page: PageKey; lang: Lang }) {
             open ? "translate-x-0" : "translate-x-full",
           )}
         >
-          <div className="flex items-center justify-between border-b border-navy/10 px-6 py-5">
+          <div className="flex items-center justify-between border-b border-navy/10 px-6 py-4">
             <Wordmark />
             <button
               type="button"
