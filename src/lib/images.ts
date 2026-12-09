@@ -12,14 +12,15 @@ export type PhotoSrc = string | undefined;
 
 export const photos = {
   /* Home */
-  hero: "/images/shared/hero/home-hero.jpg",
+  hero: "/images/shared/hero/home-hero.webp",
   experience: "/images/shared/hero/views-01.webp",
-  featured: undefined,
+  featured: "/images/shared/pedro/rua-lisboa.webp",
   guide: "/images/shared/pedro/pedro_junto_tuk-tuk.webp",
 
   /* About */
-  aboutHero: undefined,
-  aboutStory: undefined,
+  aboutHero: "/images/shared/pedro/sentir-lisboa-pedro.webp",
+  aboutStory: "/images/shared/pedro/pedro..webp",
+  aboutCertification: "/images/shared/pedro/certicado.jpg",
 
   /* Tours */
   toursHero: undefined,

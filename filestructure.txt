@@ -38,6 +38,7 @@
             |-- hero
                 |-- .gitkeep
                 |-- home-hero.jpg
+                |-- home-hero.webp
                 |-- views-01.webp
             |-- icons
                 |-- .gitkeep
@@ -58,7 +59,11 @@
                     |-- .gitkeep
             |-- pedro
                 |-- .gitkeep
+                |-- certicado.jpg
                 |-- pedro_junto_tuk-tuk.webp
+                |-- pedro..webp
+                |-- rua-lisboa.webp
+                |-- sentir-lisboa-pedro.webp
     |-- robots.txt
     |-- sitemap.xml
 |-- README.md

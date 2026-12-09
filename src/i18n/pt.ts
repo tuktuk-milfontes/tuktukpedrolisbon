@@ -144,7 +144,7 @@ export const pt = {
     hero: {
       kicker: "Tuktukpedrolisbon · Lisboa",
       title: "Lisbon Premium Private Tours",
-      subtitle: "Discover Lisbon through the eyes of a certified local guide.",
+      subtitle: "Conheça e sinta Lisboa através dos olhos de um guia local certificado.",
       subtitleAlt: "Conheça e sinta Lisboa através dos olhos de um guia local certificado.",
       imageAlt: "Vista sobre os telhados de Alfama e o rio Tejo, em Lisboa",
       scrollHint: "Explore",
@@ -226,9 +226,9 @@ export const pt = {
       cta: "Ver galeria completa",
     },
     finalCta: {
-      title: "Ready to discover the real Lisbon?",
+      title: "Pronto para descobrir a Lisboa autêntica?",
       body: "Reserve o seu passeio privado com o Pedro e conheça a cidade através dos olhos de um guia local certificado.",
-      cta: "Book Your Private Tour",
+      cta: "Reservar Passeio Privado",
       secondary: "Falar no WhatsApp",
     },
   },

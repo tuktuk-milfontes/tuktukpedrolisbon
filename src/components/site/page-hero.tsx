@@ -47,14 +47,21 @@ export function PageHero({
         </div>
 
         <div className="md:col-span-6 rise rise-2">
-          <Photo
-            src={imageSrc}
-            alt={imageAlt}
-            label={placeholderLabel}
-            arch
-            priority
-            className="h-[240px] w-full sm:h-[320px] md:h-[380px]"
-          />
+          <div className="w-full overflow-hidden rounded-2xl border border-navy/12 bg-white">
+            {imageSrc ? (
+              <img
+                src={imageSrc}
+                alt={imageAlt}
+                className="w-full object-contain"
+                loading="eager"
+                decoding="async"
+              />
+            ) : (
+              <div className="flex h-[300px] w-full items-center justify-center bg-navy/5 text-navy/40">
+                {placeholderLabel}
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </section>

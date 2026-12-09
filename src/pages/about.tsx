@@ -34,13 +34,20 @@ export function AboutPage({ lang }: { lang: Lang }) {
           </Reveal>
 
           <Reveal className="md:col-span-6" delay={100}>
-            <Photo
-              src={photos.aboutStory}
-              alt={d.home.guide.imageAlt}
-              label={d.common.placeholderPhoto}
-              arch
-              className="h-[340px] w-full sm:h-[440px]"
-            />
+            <div className="w-full overflow-hidden rounded-2xl border border-navy/12 bg-white">
+              {photos.aboutStory ? (
+                <img
+                  src={photos.aboutStory}
+                  alt={d.home.guide.imageAlt}
+                  className="w-full object-contain"
+                  loading="lazy"
+                />
+              ) : (
+                <div className="flex h-[300px] w-full items-center justify-center bg-navy/5 text-navy/40">
+                  {d.common.placeholderPhoto}
+                </div>
+              )}
+            </div>
           </Reveal>
         </div>
       </Section>
@@ -77,7 +84,20 @@ export function AboutPage({ lang }: { lang: Lang }) {
           </Reveal>
 
           <Reveal className="md:col-span-7" delay={100}>
-            <div className="overflow-hidden rounded-2xl border border-navy/12">
+            <div className="w-full overflow-hidden rounded-2xl border border-navy/12 bg-white">
+              {photos.aboutCertification ? (
+                <img
+                  src={photos.aboutCertification}
+                  alt="Certificado de guia local"
+                  className="w-full object-contain"
+                />
+              ) : (
+                <div className="flex h-[300px] w-full items-center justify-center bg-navy/5 text-navy/40">
+                  {d.common.placeholderPhoto}
+                </div>
+              )}
+            </div>
+            <div className="mt-6 overflow-hidden rounded-2xl border border-navy/12">
               <dl className="divide-y divide-navy/10">
                 {d.about.certification.items.map((item) => (
                   <div key={item.term} className="flex flex-col gap-1 bg-white px-6 py-4 sm:flex-row sm:items-center sm:justify-between">

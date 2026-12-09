@@ -49,13 +49,7 @@ export function LanguageSwitcher({
             aria-current={active ? "true" : undefined}
             className={cn(
               "rounded-full px-2 py-1 text-[0.68rem] font-semibold uppercase tracking-[0.12em] transition-colors",
-              active
-                ? tone === "light"
-                  ? "bg-white text-navy"
-                  : "bg-navy text-white"
-                : tone === "light"
-                  ? "text-white/60 hover:text-white"
-                  : "text-navy/50 hover:text-navy",
+              active ? "bg-white/20 text-white" : "text-white/60 hover:text-white",
             )}
           >
             {getContent(code).langShort}
@@ -106,7 +100,7 @@ export function SiteHeader({ page, lang }: { page: PageKey; lang: Lang }) {
         className={cn(
           "fixed inset-x-0 top-0 z-50 transition-all duration-300",
           solid
-            ? "border-b border-navy/10 bg-white/95 backdrop-blur-md"
+            ? "border-b border-navy/10 bg-azul/95 backdrop-blur-md"
             : "border-b border-transparent bg-gradient-to-b from-navy-deep/55 to-transparent",
         )}
       >
@@ -122,11 +116,8 @@ export function SiteHeader({ page, lang }: { page: PageKey; lang: Lang }) {
                 href={pagePath(item, lang)}
                 aria-current={item === page ? "page" : undefined}
                 className={cn(
-                  "relative text-[0.82rem] font-medium tracking-wide transition-colors",
-                  tone === "light"
-                    ? "text-white/80 hover:text-white"
-                    : "text-navy/70 hover:text-navy",
-                  item === page && (tone === "light" ? "text-white" : "text-navy"),
+                  "relative text-[0.82rem] font-medium tracking-wide transition-colors text-white/80 hover:text-white",
+                  item === page && "text-white"
                 )}
               >
                 {d.nav[item]}
@@ -143,7 +134,7 @@ export function SiteHeader({ page, lang }: { page: PageKey; lang: Lang }) {
               href={pagePath("booking", lang)}
               className={cn(
                 "hidden items-center gap-1.5 rounded-full px-5 py-2.5 text-[0.74rem] font-semibold uppercase tracking-[0.14em] transition-all sm:inline-flex",
-                solid ? "bg-navy text-white hover:bg-azul" : "bg-white text-navy hover:bg-white/90",
+                solid ? "bg-navy text-white hover:bg-azul" : "bg-azul text-white hover:bg-azul/90",
               )}
             >
               {d.nav.bookNow}
@@ -155,10 +146,7 @@ export function SiteHeader({ page, lang }: { page: PageKey; lang: Lang }) {
               aria-label={d.nav.menu}
               aria-expanded={open}
               className={cn(
-                "rounded-full border p-2.5 transition-colors lg:hidden",
-                tone === "light"
-                  ? "border-white/30 text-white hover:bg-white/10"
-                  : "border-navy/15 text-navy hover:bg-navy/5",
+                "rounded-full border p-2.5 transition-colors lg:hidden border-white/30 text-white hover:bg-white/10",
               )}
             >
               <Menu className="h-4 w-4" />
@@ -209,7 +197,7 @@ export function SiteHeader({ page, lang }: { page: PageKey; lang: Lang }) {
                     onClick={() => setOpen(false)}
                     className={cn(
                       "flex items-center justify-between py-3.5 font-display text-xl",
-                      item === page ? "text-azul" : "text-navy",
+                      item === page ? "text-white" : "text-white/70",
                     )}
                   >
                     {d.nav[item]}

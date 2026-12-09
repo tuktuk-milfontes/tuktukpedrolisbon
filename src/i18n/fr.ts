@@ -239,7 +239,7 @@ export const fr: Content = {
       kicker: "À propos",
       title: "Lisbonne n'est pas seulement une ville à visiter. C'est une ville à ressentir.",
       intro:
-        "Tuktukpedrolisbon est née d'une idée simple : montrer Lisbonne telle qu'elle se vit, et non seulement telle qu'elle se visite.",
+        "Tuktukpedrolisbon est née d'une idée simple : vous faire découvrir Lisbonne de l'intérieur, au rythme de ses rues, de ses histoires et de ses émotions, pour vivre la ville pleinement plutôt que de simplement la visiter.",
       imageAlt: "Rue historique de Lisbonne avec le tramway jaune",
     },
     story: {

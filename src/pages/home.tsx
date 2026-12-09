@@ -154,13 +154,20 @@ export function HomePage({ lang }: { lang: Lang }) {
       <Section className="bg-mist">
         <div className="grid items-center gap-12 md:grid-cols-12 md:gap-16">
           <Reveal className="md:col-span-5">
-            <Photo
-              src={photos.featured}
-              alt={d.home.featured.imageAlt}
-              label={d.common.placeholderPhoto}
-              arch
-              className="h-[300px] w-full sm:h-[400px] md:h-[460px]"
-            />
+            <div className="w-full overflow-hidden rounded-2xl border border-navy/12 bg-white">
+              {photos.featured ? (
+                <img
+                  src={photos.featured}
+                  alt={d.home.featured.imageAlt}
+                  className="w-full object-contain"
+                  loading="lazy"
+                />
+              ) : (
+                <div className="flex h-[300px] w-full items-center justify-center bg-navy/5 text-navy/40">
+                  {d.common.placeholderPhoto}
+                </div>
+              )}
+            </div>
           </Reveal>
 
           <Reveal className="md:col-span-7" delay={100}>
@@ -250,13 +257,20 @@ export function HomePage({ lang }: { lang: Lang }) {
         <div aria-hidden className="pattern-diag absolute inset-0 opacity-60" />
         <div className="container-x relative grid items-center gap-12 md:grid-cols-12 md:gap-16">
           <Reveal className="md:col-span-5">
-            <Photo
-              src={photos.guide}
-              alt={d.home.guide.imageAlt}
-              label={d.common.placeholderPhoto}
-              className="w-full overflow-visible"
-              imgClassName="object-none h-auto"
-            />
+            <div className="w-full overflow-hidden rounded-2xl border border-white/20 bg-navy/10">
+              {photos.guide ? (
+                <img
+                  src={photos.guide}
+                  alt={d.home.guide.imageAlt}
+                  className="w-full object-contain"
+                  loading="lazy"
+                />
+              ) : (
+                <div className="flex h-[300px] w-full items-center justify-center text-white/40">
+                  {d.common.placeholderPhoto}
+                </div>
+              )}
+            </div>
           </Reveal>
 
           <Reveal className="md:col-span-7" delay={100}>
