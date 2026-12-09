@@ -10,6 +10,7 @@ export const phoneIntl = `+${PHONE_DIGITS}`;
 export const site = {
   brand: "Tuktukpedrolisbon",
   concept: "Lisbon Premium Private Tours",
+  description: "Explore historic Lisbon and its charming traditional neighborhoods on a private Tuk-Tuk tour with a certified local guide.",
   operator: "Pedro Azevedo Lemos",
   rnaat: "RNAAT 67/2026",
   certification: {
