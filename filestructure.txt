@@ -25,8 +25,15 @@
     |-- AGENTS.md
     |-- IMAGEM-MAPEAMENTO.md
 |-- public
+    |-- android-chrome-192x192.png
+    |-- android-chrome-512x512.png
+    |-- apple-touch-icon.png
+    |-- favicon-16x16.png
+    |-- favicon-32x32.png
+    |-- favicon.ico
     |-- imagens
     |-- images
+        |-- favicon
         |-- mapeamento.json
         |-- shared
             |-- .gitkeep
@@ -65,6 +72,7 @@
                 |-- rua-lisboa.webp
                 |-- sentir-lisboa-pedro.webp
     |-- robots.txt
+    |-- site.webmanifest
     |-- sitemap.xml
 |-- README.md
 |-- src
