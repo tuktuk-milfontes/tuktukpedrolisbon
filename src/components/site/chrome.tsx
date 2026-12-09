@@ -49,7 +49,13 @@ export function LanguageSwitcher({
             aria-current={active ? "true" : undefined}
             className={cn(
               "rounded-full px-2 py-1 text-[0.68rem] font-semibold uppercase tracking-[0.12em] transition-colors",
-              active ? "bg-white/20 text-white" : "text-white/60 hover:text-white",
+              active
+                ? tone === "light"
+                  ? "bg-white text-navy"
+                  : "bg-navy text-white"
+                : tone === "light"
+                  ? "text-white/60 hover:text-white"
+                  : "text-navy/50 hover:text-navy",
             )}
           >
             {getContent(code).langShort}
@@ -172,17 +178,17 @@ export function SiteHeader({ page, lang }: { page: PageKey; lang: Lang }) {
         />
         <div
           className={cn(
-            "absolute inset-y-0 right-0 flex w-[86%] max-w-sm flex-col bg-white transition-transform duration-300 ease-out",
+            "absolute inset-y-0 right-0 flex w-[86%] max-w-sm flex-col bg-navy transition-transform duration-300 ease-out",
             open ? "translate-x-0" : "translate-x-full",
           )}
         >
-          <div className="flex items-center justify-between border-b border-navy/10 px-6 py-4">
+          <div className="flex items-center justify-between border-b border-white/10 px-6 py-4">
             <Wordmark />
             <button
               type="button"
               onClick={() => setOpen(false)}
               aria-label={d.nav.close}
-              className="rounded-full border border-navy/15 p-2 text-navy"
+              className="rounded-full border border-white/20 p-2 text-white"
             >
               <X className="h-4 w-4" />
             </button>
@@ -208,22 +214,22 @@ export function SiteHeader({ page, lang }: { page: PageKey; lang: Lang }) {
             </ul>
 
             <div className="mt-8">
-              <LanguageSwitcher page={page} lang={lang} />
+              <LanguageSwitcher page={page} lang={lang} tone="light" />
             </div>
           </nav>
 
-          <div className="border-t border-navy/10 px-6 py-5">
+          <div className="border-t border-white/10 px-6 py-5">
             <a
               href={pagePath("booking", lang)}
               onClick={() => setOpen(false)}
-              className="flex w-full items-center justify-center gap-2 rounded-full bg-navy px-5 py-3 text-[0.78rem] font-semibold uppercase tracking-[0.14em] text-white"
+              className="flex w-full items-center justify-center gap-2 rounded-full bg-white px-5 py-3 text-[0.78rem] font-semibold uppercase tracking-[0.14em] text-navy"
             >
               {d.nav.bookNow}
               <ArrowUpRight className="h-4 w-4" />
             </a>
             <a
               href={site.phoneHref}
-              className="mt-3 flex items-center justify-center gap-2 text-sm text-navy/70"
+              className="mt-3 flex items-center justify-center gap-2 text-sm text-white/70"
             >
               <Phone className="h-4 w-4" />
               {site.phoneDisplay}
